@@ -2848,6 +2848,75 @@
     .todo-alert-settings { padding: 12px 14px; }
     .todo-alert-banner { font-size: 12px; }
   }
+  /* ── Email Campaigns ── */
+  .dot-camp { background: #4a7fc1; }
+  #campaigns-view { display: none; flex-direction: column; min-height: calc(100vh - 57px); background: var(--bg); overflow-y: auto; }
+  .camp-subtabs { display: flex; gap: 6px; padding: 14px 24px 0; }
+  .camp-subtab { padding: 7px 14px; border: 1px solid var(--border); background: var(--surface); border-radius: 999px; font-family: var(--sans); font-size: 12px; color: var(--text-muted); cursor: pointer; }
+  .camp-subtab.active { background: var(--text); color: var(--bg); border-color: var(--text); }
+  .camp-grid { display: grid; grid-template-columns: minmax(0,1.1fr) minmax(0,1fr); gap: 16px; padding: 16px 24px 40px; align-items: start; }
+  .camp-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 16px; box-shadow: var(--shadow-sm); }
+  .camp-card h3 { margin: 0 0 12px; font-size: 13px; font-weight: 600; display: flex; align-items: center; gap: 8px; }
+  .camp-card h3 .camp-sub { font-family: var(--mono); font-size: 10px; font-weight: 400; color: var(--text-muted); margin-left: auto; }
+  .camp-label { display: block; font-family: var(--mono); font-size: 10px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--text-muted); margin: 10px 0 4px; }
+  .camp-input, .camp-textarea, .camp-select { width: 100%; box-sizing: border-box; padding: 9px 11px; border: 1px solid var(--border); border-radius: 8px; font-family: var(--sans); font-size: 14px; background: var(--surface); color: var(--text); }
+  .camp-textarea { min-height: 200px; resize: vertical; line-height: 1.45; }
+  .camp-textarea.sig { min-height: 70px; }
+  .camp-input:focus, .camp-textarea:focus, .camp-select:focus { outline: none; border-color: #4a7fc1; }
+  .camp-chips { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 6px; }
+  .camp-chip { padding: 3px 8px; border: 1px dashed #4a7fc1; border-radius: 6px; background: #eef3fa; color: #2c5a94; font-family: var(--mono); font-size: 11px; cursor: pointer; }
+  .camp-mode { display: flex; gap: 8px; margin-top: 4px; }
+  .camp-mode label { flex: 1; display: flex; gap: 8px; align-items: flex-start; padding: 10px; border: 1px solid var(--border); border-radius: 8px; cursor: pointer; font-size: 13px; }
+  .camp-mode label.on { border-color: #4a7fc1; background: #eef3fa; }
+  .camp-mode small { display: block; color: var(--text-muted); font-size: 11px; margin-top: 2px; }
+  .camp-toolbar { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-bottom: 8px; }
+  .camp-toolbar .camp-input, .camp-toolbar .camp-select { width: auto; flex: 1; min-width: 120px; padding: 7px 10px; font-size: 13px; }
+  .camp-btn { padding: 8px 14px; border: 1px solid var(--border); border-radius: 8px; background: var(--surface); color: var(--text); font-family: var(--sans); font-size: 13px; cursor: pointer; white-space: nowrap; }
+  .camp-btn:hover { background: var(--bg); }
+  .camp-btn.primary { background: #4a7fc1; border-color: #4a7fc1; color: #fff; font-weight: 500; }
+  .camp-btn.primary:hover { background: #3c6ba6; }
+  .camp-btn.small { padding: 5px 10px; font-size: 12px; }
+  .camp-btn:disabled { opacity: 0.5; cursor: not-allowed; }
+  .camp-list { max-height: 420px; overflow-y: auto; border: 1px solid var(--border); border-radius: 8px; }
+  .camp-row { display: flex; gap: 10px; align-items: center; padding: 8px 10px; border-bottom: 1px solid var(--border); font-size: 13px; }
+  .camp-row:last-child { border-bottom: none; }
+  .camp-row.dim { opacity: 0.5; }
+  .camp-row input[type=checkbox] { width: 17px; height: 17px; flex-shrink: 0; accent-color: #4a7fc1; }
+  .camp-row-main { flex: 1; min-width: 0; }
+  .camp-row-name { font-weight: 500; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .camp-row-meta { font-family: var(--mono); font-size: 10px; color: var(--text-muted); margin-top: 2px; }
+  .camp-row select { max-width: 48%; padding: 4px 6px; border: 1px solid var(--border); border-radius: 6px; font-size: 12px; background: var(--surface); color: var(--text); }
+  .camp-preview { border: 1px solid var(--border); border-radius: 8px; padding: 14px; font-size: 14px; line-height: 1.5; background: #fff; color: #1a1814; min-height: 120px; word-wrap: break-word; }
+  .camp-preview-head { font-family: var(--mono); font-size: 11px; color: var(--text-muted); border-bottom: 1px solid var(--border); padding-bottom: 8px; margin-bottom: 10px; }
+  .camp-preview-head b { color: var(--text); font-family: var(--sans); font-size: 13px; }
+  .camp-warn { margin-top: 8px; padding: 8px 10px; border-radius: 8px; background: var(--warning-light); color: var(--warning); font-size: 12px; }
+  .camp-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+  .camp-progress { margin-top: 12px; display: none; }
+  .camp-progress.on { display: block; }
+  .camp-bar { height: 8px; background: var(--border); border-radius: 999px; overflow: hidden; }
+  .camp-bar > div { height: 100%; width: 0; background: #4a7fc1; transition: width 0.3s; }
+  .camp-progress-text { font-family: var(--mono); font-size: 11px; color: var(--text-muted); margin-top: 6px; }
+  .camp-hist { padding: 16px 24px 40px; display: flex; flex-direction: column; gap: 10px; }
+  .camp-hist-item { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); }
+  .camp-hist-head { display: flex; gap: 10px; align-items: center; padding: 12px 14px; cursor: pointer; flex-wrap: wrap; }
+  .camp-hist-title { font-weight: 600; font-size: 14px; flex: 1; min-width: 160px; }
+  .camp-hist-meta { font-family: var(--mono); font-size: 11px; color: var(--text-muted); }
+  .camp-pill { font-family: var(--mono); font-size: 10px; padding: 2px 8px; border-radius: 999px; background: var(--success-light); color: var(--success); }
+  .camp-pill.draft { background: var(--info-light); color: var(--info); }
+  .camp-pill.fail { background: var(--danger-light); color: var(--danger); }
+  .camp-hist-body { display: none; border-top: 1px solid var(--border); padding: 12px 14px; font-size: 13px; }
+  .camp-hist-item.open .camp-hist-body { display: block; }
+  .camp-hist-rec { display: flex; gap: 8px; padding: 4px 0; border-bottom: 1px dashed var(--border); font-size: 12px; }
+  .camp-hist-rec:last-child { border-bottom: none; }
+  .camp-empty { text-align: center; padding: 40px; font-family: var(--mono); font-size: 12px; color: var(--text-muted); }
+  body.viewer-mode .camp-send-only { display: none !important; }
+  @media (max-width: 768px) {
+    .camp-grid { grid-template-columns: 1fr; padding: 12px 12px 100px; }
+    .camp-subtabs { padding: 12px 12px 0; }
+    .camp-hist { padding: 12px 12px 100px; }
+    .camp-input, .camp-textarea, .camp-select { font-size: 16px; } /* stops iOS zoom */
+    .camp-list { max-height: 360px; }
+  }
 </style>
 <script>
 // Load MSAL dynamically
@@ -2964,6 +3033,10 @@
         <span class="nav-dot dot-todo"></span>
         To-Do
         <span class="todo-notif-dot" id="todo-notif-dot"></span>
+      </button>
+      <button class="nav-item" onclick="switchTab('campaigns',this)">
+        <span class="nav-dot dot-camp"></span>
+        Campaigns
       </button>
     </nav>
     <div class="sidebar-footer" id="sidebar-footer">
@@ -3202,6 +3275,87 @@
           <textarea id="ai-input" placeholder="Ask about your clients…" style="flex:1;padding:10px 14px;border:1px solid var(--border);border-radius:var(--radius);font-family:var(--sans);font-size:13px;background:var(--bg);color:var(--text);resize:none;height:42px;max-height:120px;line-height:1.5;outline:none;" onkeydown="if(event.key==='Enter'&&!event.shiftKey){event.preventDefault();sendAiMessage();}" oninput="this.style.height='42px';this.style.height=Math.min(this.scrollHeight,120)+'px';this.style.borderColor='var(--accent)'" onblur="this.style.borderColor='var(--border)'"></textarea>
           <button class="ai-send-btn" id="ai-send-btn" onclick="sendAiMessage()" style="padding:10px 18px;background:var(--text);color:var(--bg);border:none;border-radius:var(--radius);font-family:var(--sans);font-size:13px;font-weight:500;cursor:pointer;white-space:nowrap;height:42px;transition:opacity 0.15s;">Send</button>
         </div>
+      </div>
+
+      <!-- Email Campaigns view -->
+      <div id="campaigns-view">
+        <div class="camp-subtabs">
+          <button class="camp-subtab active" id="camp-subtab-new" onclick="campSetView('new')">✉ New campaign</button>
+          <button class="camp-subtab" id="camp-subtab-hist" onclick="campSetView('hist')">History <span id="camp-hist-count"></span></button>
+        </div>
+
+        <div id="camp-new-wrap" class="camp-grid">
+          <!-- Left: compose -->
+          <div class="camp-card">
+            <h3>Compose <span class="camp-sub" id="camp-ms-status">Outlook: not signed in</span></h3>
+            <label class="camp-label" for="camp-name">Campaign name (for your records)</label>
+            <input class="camp-input" id="camp-name" type="text" placeholder="e.g. Q1 TBR scheduling">
+
+            <label class="camp-label" for="camp-subject">Subject</label>
+            <input class="camp-input" id="camp-subject" type="text" placeholder="e.g. Quick check-in, {firstName}" oninput="campRenderPreview()" onfocus="campLastField=this">
+
+            <label class="camp-label" for="camp-body">Message</label>
+            <textarea class="camp-textarea" id="camp-body" placeholder="Hi {firstName},&#10;&#10;Just wanted to check in…" oninput="campRenderPreview()" onfocus="campLastField=this"></textarea>
+            <div class="camp-chips">
+              <span class="camp-chip" onclick="campInsert('{firstName}')">{firstName}</span>
+              <span class="camp-chip" onclick="campInsert('{fullName}')">{fullName}</span>
+              <span class="camp-chip" onclick="campInsert('{company}')">{company}</span>
+              <span class="camp-chip" onclick="campInsert('{city}')">{city}</span>
+            </div>
+
+            <label class="camp-label" for="camp-sig">Signature (saved, added to every email)</label>
+            <textarea class="camp-textarea sig" id="camp-sig" oninput="campRenderPreview()" onblur="campSaveSignature()"></textarea>
+
+            <label class="camp-label">Delivery</label>
+            <div class="camp-mode">
+              <label id="camp-mode-send-lbl"><input type="radio" name="camp-mode" value="send" onchange="campModeChange()"> <span>Send now<small>Goes out from your Outlook, spaced ~2 sec apart</small></span></label>
+              <label id="camp-mode-draft-lbl"><input type="radio" name="camp-mode" value="draft" onchange="campModeChange()"> <span>Save as drafts<small>Lands in Outlook Drafts so you can review each one</small></span></label>
+            </div>
+
+            <div class="camp-actions camp-send-only">
+              <button class="camp-btn" onclick="campSendTest()">Send test to me</button>
+              <button class="camp-btn primary" id="camp-go-btn" onclick="campStart()">Send to 0</button>
+              <button class="camp-btn" id="camp-cancel-btn" onclick="campCancel()" style="display:none">Stop</button>
+            </div>
+            <div class="camp-progress" id="camp-progress">
+              <div class="camp-bar"><div id="camp-bar-fill"></div></div>
+              <div class="camp-progress-text" id="camp-progress-text"></div>
+            </div>
+          </div>
+
+          <!-- Right: recipients + preview -->
+          <div style="display:flex;flex-direction:column;gap:16px;min-width:0;">
+            <div class="camp-card">
+              <h3>Recipients <span class="camp-sub" id="camp-sel-count">0 selected</span></h3>
+              <div class="camp-toolbar">
+                <input class="camp-input" id="camp-search" type="text" placeholder="Search…" oninput="campRenderRecipients()">
+                <select class="camp-select" id="camp-area" onchange="campRenderRecipients()"></select>
+              </div>
+              <div class="camp-toolbar">
+                <button class="camp-btn small" onclick="campSelectVisible(true)">Select shown</button>
+                <button class="camp-btn small" onclick="campSelectVisible(false)">Clear shown</button>
+                <label style="font-size:12px;color:var(--text-muted);display:flex;gap:5px;align-items:center;margin-left:auto;">
+                  <input type="checkbox" id="camp-hide-recent" onchange="campRenderRecipients()"> Hide emailed in last 30 days
+                </label>
+              </div>
+              <div class="camp-list" id="camp-list"></div>
+            </div>
+
+            <div class="camp-card">
+              <h3>Preview
+                <span class="camp-sub" style="display:flex;gap:4px;align-items:center;">
+                  <button class="camp-btn small" onclick="campPreviewNav(-1)">‹</button>
+                  <span id="camp-prev-pos">—</span>
+                  <button class="camp-btn small" onclick="campPreviewNav(1)">›</button>
+                </span>
+              </h3>
+              <div class="camp-preview" id="camp-preview"></div>
+              <div id="camp-preview-warn"></div>
+            </div>
+          </div>
+        </div>
+
+        <div id="camp-hist-wrap" class="camp-hist" style="display:none"></div>
       </div>
 
       <!-- To-Do view -->
@@ -3881,7 +4035,7 @@ const filterOptions={
   reports:['all','overdue','due-soon','on-track','not-sent'],
 };
 const filterLabels={all:'All statuses',overdue:'Overdue',missed:'Missed visit','due-soon':'Due soon','on-track':'On track','not-visited':'Not yet visited',pending:'Pending',completed:'Completed','not-scheduled':'Not scheduled',reviewed:'Reviewed',sent:'Awaiting review','not-sent':'Not sent'};
-const tabTitles={clients:'Clients',visits:'Visits',tbr:'TBRs',reviews:'Google reviews',reports:'The Valley View',map:'Map',calendar:'Calendar',cadence:'Client Cadence'};
+const tabTitles={clients:'Clients',visits:'Visits',tbr:'TBRs',reviews:'Google reviews',reports:'The Valley View',map:'Map',calendar:'Calendar',cadence:'Client Cadence',campaigns:'Email Campaigns',dashboard:'Dashboard',ai:'Ask Claude',todo:'Daily To-Do'};
 
 function updateFilterOptions(){
   const sel=document.getElementById('filter');
@@ -4296,6 +4450,7 @@ function render(){
   const f=document.getElementById('filter').value;
   const title=document.getElementById('topbar-title');
   title.innerHTML=`${tabTitles[currentTab]} <span>${clients.length} clients</span>`;
+  if(currentTab==='campaigns' && typeof campInited!=='undefined' && campInited) campRenderRecipients();
 
   // Show/hide bulk select button based on current tab
   const btnBulk = document.getElementById('btn-bulk-select');
@@ -4638,6 +4793,31 @@ function switchTab(tab,el){
   // Always hide dashboard/cadence unless explicitly switching to them
   if(dashView) dashView.style.display = 'none';
   if(cadView) cadView.style.display = 'none';
+  const campView = document.getElementById('campaigns-view');
+  if(campView) campView.style.display = 'none';
+
+  if(tab === 'campaigns'){
+    clientsView.style.display = 'none';
+    mapView.style.display = 'none';
+    calView.style.display = 'none';
+    document.getElementById('ai-view').style.display = 'none';
+    document.getElementById('todo-view').style.display = 'none';
+    tableWrap.style.display = 'none';
+    cardsWrap.style.display = 'none';
+    statsBar.style.display = 'none';
+    if(searchWrap) searchWrap.style.display = 'none';
+    if(filterSel) filterSel.style.display = 'none';
+    if(btnAdd) btnAdd.style.display = 'none';
+    const btnBulk = document.getElementById('btn-bulk-select');
+    if(btnBulk) btnBulk.style.display = 'none';
+    const tbrToggle = document.getElementById('tbr-view-toggle');
+    if(tbrToggle) tbrToggle.style.display = 'none';
+    if(bulkMode) exitBulkMode();
+    campView.style.display = 'flex';
+    if(topbar) topbar.innerHTML = 'Email Campaigns <span>sent from your Outlook</span>';
+    campInit();
+    return;
+  }
 
   if(tab === 'dashboard'){
     clientsView.style.display = 'none';
@@ -9085,6 +9265,589 @@ async function bulkLogEmail() {
   exitBulkMode();
 }
 
+
+// ══════════════════════════════════════════════════════════════
+// ── Email Campaigns (sent from your Outlook via Microsoft Graph) ──
+// Tables: email_campaigns, email_campaign_recipients (see SQL in release notes)
+// ══════════════════════════════════════════════════════════════
+const CAMP_SEND_GAP_MS = 2100;          // ~28/min, under Outlook's 30/min cap
+const CAMP_MAIL_SCOPES = ['Mail.Send', 'Mail.ReadWrite'];
+const CAMP_DEFAULT_SIG = 'Regards,\nDavid Messore\nValley Techlogic';
+const CAMP_FIELDS = ['firstName', 'fullName', 'company', 'city'];
+
+let campInited = false;
+let campCampaigns = [];      // rows from email_campaigns
+let campRecipLog = [];       // rows from email_campaign_recipients
+let campSel = {};            // clientName -> option value ('0','1',...,'all')
+let campRows = [];           // currently rendered client rows (for index lookups)
+let campPreviewIdx = 0;
+let campLastField = null;
+let campSending = false;
+let campCancelFlag = false;
+let campTablesOk = true;
+
+function campIsViewer(){ return sessionStorage.getItem('cvt_viewer') === '1'; }
+function campEsc(s){ return String(s == null ? '' : s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
+function campSleep(ms){ return new Promise(r => setTimeout(r, ms)); }
+function campId(){ return Date.now() + '_' + Math.random().toString(36).slice(2,7); }
+
+// ── Init / load ──
+async function campInit(){
+  campRestoreDraft();
+  campPopulateAreas();
+  if(!campInited){
+    campInited = true;
+    await campLoad();
+  }
+  campRenderRecipients();
+  campUpdateMsStatus();
+}
+
+async function campLoad(){
+  campTablesOk = true;
+  try {
+    const [c, r, s] = await Promise.all([
+      sbGet('email_campaigns'),
+      sbGet('email_campaign_recipients'),
+      sbGet('app_settings').catch(() => [])
+    ]);
+    if(!Array.isArray(c) || !Array.isArray(r)){
+      campTablesOk = false;
+      console.warn('Campaign tables missing or blocked:', c, r);
+    } else {
+      campCampaigns = c;
+      campRecipLog = r;
+    }
+    const sigRow = Array.isArray(s) ? s.find(x => x.key === 'email_signature') : null;
+    const sigEl = document.getElementById('camp-sig');
+    if(sigRow && sigRow.value != null) sigEl.value = sigRow.value;
+    else if(!sigEl.value) sigEl.value = CAMP_DEFAULT_SIG;
+  } catch(e){
+    campTablesOk = false;
+    console.warn('Campaign load failed', e);
+  }
+  campUpdateHistCount();
+}
+
+function campUpdateHistCount(){
+  const el = document.getElementById('camp-hist-count');
+  if(el) el.textContent = campCampaigns.length ? '(' + campCampaigns.length + ')' : '';
+}
+
+async function campSaveSignature(){
+  const v = document.getElementById('camp-sig').value;
+  try { await sbUpsert('app_settings', { key: 'email_signature', value: v }); }
+  catch(e){ showStatus('Signature not saved: ' + e.message, false); }
+}
+
+// ── Compose autosave (so a reload on iPhone doesn't lose your work) ──
+function campSaveDraftLocal(){
+  try {
+    localStorage.setItem('cvt_camp_draft', JSON.stringify({
+      name: document.getElementById('camp-name').value,
+      subject: document.getElementById('camp-subject').value,
+      body: document.getElementById('camp-body').value,
+      sel: campSel
+    }));
+  } catch(e){}
+}
+function campRestoreDraft(){
+  if(campInited) return;
+  try {
+    const d = JSON.parse(localStorage.getItem('cvt_camp_draft') || 'null');
+    if(d){
+      document.getElementById('camp-name').value = d.name || '';
+      document.getElementById('camp-subject').value = d.subject || '';
+      document.getElementById('camp-body').value = d.body || '';
+      campSel = d.sel || {};
+    }
+  } catch(e){}
+  const mode = localStorage.getItem('cvt_camp_mode') || 'draft';
+  const radio = document.querySelector('input[name="camp-mode"][value="' + mode + '"]');
+  if(radio) radio.checked = true;
+  campModeChange(true);
+}
+['camp-name','camp-subject','camp-body'].forEach(id => {
+  document.addEventListener('input', e => { if(e.target && e.target.id === id) campSaveDraftLocal(); });
+});
+
+function campMode(){
+  const r = document.querySelector('input[name="camp-mode"]:checked');
+  return r ? r.value : 'draft';
+}
+function campModeChange(silent){
+  const m = campMode();
+  if(!silent) localStorage.setItem('cvt_camp_mode', m);
+  document.getElementById('camp-mode-send-lbl').classList.toggle('on', m === 'send');
+  document.getElementById('camp-mode-draft-lbl').classList.toggle('on', m === 'draft');
+  campUpdateGoBtn();
+}
+
+function campSetView(v){
+  document.getElementById('camp-subtab-new').classList.toggle('active', v === 'new');
+  document.getElementById('camp-subtab-hist').classList.toggle('active', v === 'hist');
+  document.getElementById('camp-new-wrap').style.display = v === 'new' ? '' : 'none';
+  document.getElementById('camp-hist-wrap').style.display = v === 'hist' ? '' : 'none';
+  if(v === 'hist') campRenderHistory();
+}
+
+function campInsert(tok){
+  const el = campLastField || document.getElementById('camp-body');
+  const s = el.selectionStart ?? el.value.length, e = el.selectionEnd ?? el.value.length;
+  el.value = el.value.slice(0, s) + tok + el.value.slice(e);
+  el.focus();
+  el.selectionStart = el.selectionEnd = s + tok.length;
+  campSaveDraftLocal();
+  campRenderPreview();
+}
+
+// ── Recipients ──
+function campContactOptions(name){
+  const prof = clientProfiles[name] || {};
+  const opts = [];
+  (prof.contacts || []).forEach(ct => {
+    if(!ct || !ct.name && !ct.email && !ct.altEmail) return;
+    if(ct.email) opts.push({ name: ct.name || '', email: ct.email.trim(), position: ct.position || '' });
+    if(ct.altEmail) opts.push({ name: ct.name || '', email: ct.altEmail.trim(), position: ct.position || '', alt: true });
+  });
+  return opts.filter(o => /\S+@\S+\.\S+/.test(o.email));
+}
+
+function campLastEmailed(name){
+  let last = '';
+  campRecipLog.forEach(r => { if(r.client_name === name && r.status !== 'failed' && (r.sent_at||'') > last) last = r.sent_at; });
+  return last;
+}
+
+function campPopulateAreas(){
+  const sel = document.getElementById('camp-area');
+  const cur = sel.value;
+  const names = (typeof areaList !== 'undefined' ? areaList : []).map(a => a.name);
+  sel.innerHTML = '<option value="">All areas</option>' +
+    names.map(n => `<option value="${campEsc(n)}">${campEsc(n)}</option>`).join('') +
+    '<option value="__none">No area assigned</option>';
+  sel.value = cur;
+}
+
+function campRenderRecipients(){
+  const q = (document.getElementById('camp-search').value || '').toLowerCase().trim();
+  const area = document.getElementById('camp-area').value;
+  const hideRecent = document.getElementById('camp-hide-recent').checked;
+  const cutoff = new Date(Date.now() - 30*864e5).toISOString();
+
+  campRows = clients
+    .filter(c => {
+      if(q && !(c.name.toLowerCase().includes(q) || (c.city||'').toLowerCase().includes(q))) return false;
+      const a = clientAreaData[c.name] || '';
+      if(area === '__none' && a) return false;
+      if(area && area !== '__none' && a !== area) return false;
+      if(hideRecent && campLastEmailed(c.name) > cutoff) return false;
+      return true;
+    })
+    .map(c => ({ c, opts: campContactOptions(c.name) }))
+    .sort((x, y) => (y.opts.length > 0) - (x.opts.length > 0) || x.c.name.localeCompare(y.c.name));
+
+  const list = document.getElementById('camp-list');
+  if(!campRows.length){
+    list.innerHTML = '<div class="camp-empty">No clients match.</div>';
+  } else {
+    list.innerHTML = campRows.map((row, i) => {
+      const { c, opts } = row;
+      const last = campLastEmailed(c.name);
+      const meta = [c.city, clientAreaData[c.name], last ? 'emailed ' + fmt(last.slice(0,10)) : ''].filter(Boolean).join(' · ');
+      if(!opts.length){
+        return `<div class="camp-row dim"><input type="checkbox" disabled>
+          <div class="camp-row-main"><div class="camp-row-name">${campEsc(c.name)}</div>
+          <div class="camp-row-meta">no email on file${meta ? ' · ' + campEsc(meta) : ''}</div></div></div>`;
+      }
+      const selVal = campSel[c.name];
+      const checked = selVal != null;
+      let optHtml = opts.map((o, j) =>
+        `<option value="${j}"${String(selVal) === String(j) ? ' selected' : ''}>${campEsc(o.name || o.email)}${o.alt ? ' (alt)' : ''}</option>`).join('');
+      if(opts.length > 1) optHtml += `<option value="all"${selVal === 'all' ? ' selected' : ''}>All ${opts.length} (separate emails)</option>`;
+      return `<div class="camp-row">
+        <input type="checkbox" ${checked ? 'checked' : ''} onchange="campToggle(${i}, this.checked)">
+        <div class="camp-row-main"><div class="camp-row-name">${campEsc(c.name)}</div>
+          <div class="camp-row-meta">${campEsc(meta)}</div></div>
+        <select onchange="campPickContact(${i}, this.value)">${optHtml}</select>
+      </div>`;
+    }).join('');
+  }
+  campAfterSelChange();
+}
+
+function campToggle(i, on){
+  const row = campRows[i]; if(!row) return;
+  if(on){ const s = row.c.name; const sel = document.querySelectorAll('#camp-list .camp-row')[i]?.querySelector('select'); campSel[s] = sel ? sel.value : '0'; }
+  else delete campSel[row.c.name];
+  campAfterSelChange();
+}
+function campPickContact(i, val){
+  const row = campRows[i]; if(!row) return;
+  campSel[row.c.name] = val;
+  const cb = document.querySelectorAll('#camp-list .camp-row')[i]?.querySelector('input[type=checkbox]');
+  if(cb) cb.checked = true;
+  campAfterSelChange();
+}
+function campSelectVisible(on){
+  campRows.forEach(row => {
+    if(!row.opts.length) return;
+    if(on){ if(campSel[row.c.name] == null) campSel[row.c.name] = '0'; }
+    else delete campSel[row.c.name];
+  });
+  campRenderRecipients();
+}
+
+function campAfterSelChange(){
+  // drop selections for clients that no longer exist
+  Object.keys(campSel).forEach(n => { if(!clients.some(c => c.name === n)) delete campSel[n]; });
+  const recips = campBuildRecipients();
+  const nClients = Object.keys(campSel).length;
+  document.getElementById('camp-sel-count').textContent =
+    nClients + ' client' + (nClients !== 1 ? 's' : '') + ' · ' + recips.length + ' email' + (recips.length !== 1 ? 's' : '');
+  if(campPreviewIdx >= recips.length) campPreviewIdx = 0;
+  campUpdateGoBtn();
+  campSaveDraftLocal();
+  campRenderPreview();
+}
+
+function campUpdateGoBtn(){
+  const btn = document.getElementById('camp-go-btn'); if(!btn) return;
+  if(campSending) return;
+  const n = campBuildRecipients().length;
+  btn.textContent = campMode() === 'send' ? `Send to ${n}` : `Create ${n} draft${n !== 1 ? 's' : ''}`;
+  btn.disabled = n === 0;
+}
+
+// Expand selections into one entry per email, de-duplicated by address
+function campBuildRecipients(){
+  const out = [], seen = new Set();
+  clients.forEach(c => {
+    const v = campSel[c.name]; if(v == null) return;
+    const opts = campContactOptions(c.name); if(!opts.length) return;
+    const picks = v === 'all' ? opts : [opts[parseInt(v, 10)] || opts[0]];
+    picks.forEach(o => {
+      const key = o.email.toLowerCase();
+      if(seen.has(key)) return;
+      seen.add(key);
+      out.push({ client: c, contact: o });
+    });
+  });
+  return out;
+}
+
+// ── Merge + render ──
+function campVals(r){
+  const full = (r.contact.name || '').trim();
+  return {
+    firstName: full ? full.split(/\s+/)[0] : 'there',
+    fullName: full || 'there',
+    company: r.client.name,
+    city: r.client.city || ''
+  };
+}
+function campMerge(text, r){
+  const v = campVals(r);
+  return String(text || '').replace(/\{(firstName|fullName|company|city)\}/g, (_, k) => v[k]);
+}
+function campTextToHtml(t){
+  let h = campEsc(t);
+  h = h.replace(/(https?:\/\/[^\s<]+[^\s<.,;:!?)\]'"])/g, '<a href="$1">$1</a>');
+  return h.replace(/\r?\n/g, '<br>');
+}
+function campBuildMessage(r){
+  const subject = campMerge(document.getElementById('camp-subject').value, r).trim();
+  const body = campMerge(document.getElementById('camp-body').value, r);
+  const sig = document.getElementById('camp-sig').value;
+  const html = '<div style="font-family:Aptos,Calibri,Arial,sans-serif;font-size:11pt;color:#1a1814;line-height:1.4;">' +
+    campTextToHtml(body) + (sig.trim() ? '<br><br>' + campTextToHtml(sig) : '') + '</div>';
+  return { subject, html };
+}
+
+function campPreviewNav(d){
+  const n = campBuildRecipients().length; if(!n) return;
+  campPreviewIdx = (campPreviewIdx + d + n) % n;
+  campRenderPreview();
+}
+
+function campRenderPreview(){
+  const box = document.getElementById('camp-preview'); if(!box) return;
+  const recips = campBuildRecipients();
+  const pos = document.getElementById('camp-prev-pos');
+  const warnEl = document.getElementById('camp-preview-warn');
+  const sample = recips[campPreviewIdx] || { client: { name: 'Sample Company', city: 'Merced' }, contact: { name: 'Pat Sample', email: 'pat@example.com' } };
+  pos.textContent = recips.length ? (campPreviewIdx + 1) + ' / ' + recips.length : 'sample';
+  const m = campBuildMessage(sample);
+  box.innerHTML = `<div class="camp-preview-head">To: <b>${campEsc(sample.contact.name || '')}</b> &lt;${campEsc(sample.contact.email)}&gt;<br>
+    Subject: <b>${campEsc(m.subject) || '<span style="color:var(--danger)">(no subject)</span>'}</b></div>${m.html}`;
+
+  const warns = [];
+  const all = document.getElementById('camp-subject').value + ' ' + document.getElementById('camp-body').value;
+  const bad = (all.match(/\{[^}]*\}/g) || []).filter(t => !CAMP_FIELDS.includes(t.slice(1, -1)));
+  if(bad.length) warns.push('Unknown merge field' + (bad.length > 1 ? 's' : '') + ': ' + [...new Set(bad)].join(', ') + ' (fields are case-sensitive)');
+  if(/\{(firstName|fullName)\}/.test(all)){
+    const noName = recips.filter(r => !(r.contact.name || '').trim()).length;
+    if(noName) warns.push(noName + ' recipient' + (noName > 1 ? 's have' : ' has') + ' no contact name, so they\'ll get "there"');
+  }
+  if(!campTablesOk) warns.push('Campaign tables aren\'t set up in Supabase yet. Run the SQL first; sending is blocked until then.');
+  warnEl.innerHTML = warns.map(w => `<div class="camp-warn">${campEsc(w)}</div>`).join('');
+}
+
+// ── Microsoft Graph ──
+async function getMailToken(){
+  const app = await getMsal();
+  await app.initialize();
+  const accounts = app.getAllAccounts();
+  if(accounts.length > 0 && !msalAccount) msalAccount = accounts[0];
+  const req = { scopes: CAMP_MAIL_SCOPES, account: msalAccount || undefined };
+  try {
+    const res = await app.acquireTokenSilent(req);
+    msalAccount = res.account;
+    return res.accessToken;
+  } catch(e){
+    const res = await app.acquireTokenPopup(req);
+    msalAccount = res.account;
+    return res.accessToken;
+  } finally { campUpdateMsStatus(); }
+}
+
+function campUpdateMsStatus(){
+  const el = document.getElementById('camp-ms-status'); if(!el) return;
+  el.textContent = msalAccount ? 'Outlook: ' + msalAccount.username : 'Outlook: signs in on first send';
+}
+
+// Returns {ok, status, error}. Retries on 429/503 using Retry-After.
+async function campGraphPost(token, url, payload){
+  for(let attempt = 0; attempt < 4; attempt++){
+    let res;
+    try {
+      res = await fetch(url, { method: 'POST', headers: { 'Authorization': 'Bearer ' + token, 'Content-Type': 'application/json' }, body: JSON.stringify(payload) });
+    } catch(e){
+      if(attempt < 3){ await campSleep(3000); continue; }
+      return { ok: false, status: 0, error: 'Network error: ' + e.message };
+    }
+    if(res.ok) return { ok: true, status: res.status };
+    if(res.status === 429 || res.status === 503){
+      const wait = (parseInt(res.headers.get('Retry-After') || '30', 10) || 30) * 1000;
+      campProgress(null, 'Outlook asked to slow down, waiting ' + Math.round(wait/1000) + 's…');
+      await campSleep(wait);
+      continue;
+    }
+    let msg = res.statusText;
+    try { const j = await res.json(); msg = (j.error && (j.error.message || j.error.code)) || msg; } catch(e){}
+    return { ok: false, status: res.status, error: msg };
+  }
+  return { ok: false, status: 429, error: 'Rate limited too many times' };
+}
+
+function campGraphMessage(r, m){
+  return {
+    subject: m.subject,
+    body: { contentType: 'HTML', content: m.html },
+    toRecipients: [{ emailAddress: { address: r.contact.email, name: r.contact.name || r.client.name } }]
+  };
+}
+
+async function campDeliver(token, mode, r){
+  const m = campBuildMessage(r);
+  const msg = campGraphMessage(r, m);
+  if(mode === 'send') return campGraphPost(token, 'https://graph.microsoft.com/v1.0/me/sendMail', { message: msg, saveToSentItems: true });
+  return campGraphPost(token, 'https://graph.microsoft.com/v1.0/me/messages', msg);
+}
+
+// ── Validation ──
+function campValidate(needRecips){
+  if(campIsViewer()){ alert('View-only mode can\'t send email.'); return false; }
+  if(!document.getElementById('camp-subject').value.trim()){ alert('Add a subject first.'); return false; }
+  if(!document.getElementById('camp-body').value.trim()){ alert('Add a message first.'); return false; }
+  const all = document.getElementById('camp-subject').value + document.getElementById('camp-body').value;
+  const bad = (all.match(/\{[^}]*\}/g) || []).filter(t => !CAMP_FIELDS.includes(t.slice(1, -1)));
+  if(bad.length && !confirm('These merge fields aren\'t recognized and will go out as-is:\n' + [...new Set(bad)].join(', ') + '\n\nContinue anyway?')) return false;
+  if(needRecips && !campBuildRecipients().length){ alert('Pick at least one recipient.'); return false; }
+  return true;
+}
+
+async function campSendTest(){
+  if(!campValidate(false)) return;
+  let token;
+  try { token = await getMailToken(); } catch(e){ alert('Microsoft sign-in failed: ' + e.message); return; }
+  const me = msalAccount && msalAccount.username;
+  if(!me){ alert('Couldn\'t determine your email address.'); return; }
+  const sample = campBuildRecipients()[campPreviewIdx] || { client: { name: 'Sample Company', city: 'Merced' }, contact: { name: 'Pat Sample', email: me } };
+  const r = { client: sample.client, contact: { name: sample.contact.name, email: me } };
+  const m = campBuildMessage(sample);
+  const res = await campGraphPost(token, 'https://graph.microsoft.com/v1.0/me/sendMail',
+    { message: { ...campGraphMessage(r, m), subject: '[TEST] ' + m.subject }, saveToSentItems: false });
+  if(res.ok) showStatus('✓ Test sent to ' + me + ' (merged as ' + (sample.contact.name || 'sample') + ')');
+  else alert('Test failed (' + res.status + '): ' + res.error + (res.status === 403 ? '\n\nThe app may still need the Mail.Send permission approved in Azure.' : ''));
+}
+
+// ── Main send loop ──
+function campProgress(frac, text){
+  const wrap = document.getElementById('camp-progress');
+  wrap.classList.add('on');
+  if(frac != null) document.getElementById('camp-bar-fill').style.width = Math.round(frac * 100) + '%';
+  if(text != null) document.getElementById('camp-progress-text').textContent = text;
+}
+function campCancel(){ campCancelFlag = true; campProgress(null, 'Stopping after the current email…'); }
+function campBeforeUnload(e){ if(campSending){ e.preventDefault(); e.returnValue = ''; } }
+
+async function campStart(){
+  if(campSending) return;
+  if(!campValidate(true)) return;
+  if(!campTablesOk){ alert('Campaign tables aren\'t set up in Supabase yet. Run the SQL in the Supabase SQL Editor, then refresh.'); return; }
+  const mode = campMode();
+  const recips = campBuildRecipients();
+  const mins = Math.max(1, Math.ceil(recips.length * CAMP_SEND_GAP_MS / 60000));
+  const verb = mode === 'send' ? 'SEND' : 'create Outlook drafts for';
+  if(!confirm(`About to ${verb} ${recips.length} email${recips.length !== 1 ? 's' : ''}.\nTakes about ${mins} minute${mins !== 1 ? 's' : ''}. Keep this screen open.\n\nGo?`)) return;
+
+  let token;
+  try { token = await getMailToken(); } catch(e){ alert('Microsoft sign-in failed: ' + e.message); return; }
+
+  const campaign = {
+    id: campId(),
+    name: document.getElementById('camp-name').value.trim() || document.getElementById('camp-subject').value.trim(),
+    subject: document.getElementById('camp-subject').value,
+    body: document.getElementById('camp-body').value,
+    signature: document.getElementById('camp-sig').value,
+    mode,
+    created_at: new Date().toISOString(),
+    recipient_count: recips.length,
+    sent_count: 0,
+    failed_count: 0,
+    status: 'sending'
+  };
+  // Log the campaign BEFORE sending anything. If this fails, nothing goes out.
+  try { await sbUpsert('email_campaigns', campaign); }
+  catch(e){ alert('Couldn\'t save the campaign to Supabase, so nothing was sent.\n\n' + e.message); return; }
+  campCampaigns.push(campaign);
+
+  campSending = true; campCancelFlag = false;
+  window.addEventListener('beforeunload', campBeforeUnload);
+  const goBtn = document.getElementById('camp-go-btn');
+  goBtn.disabled = true; goBtn.textContent = mode === 'send' ? 'Sending…' : 'Creating drafts…';
+  document.getElementById('camp-cancel-btn').style.display = '';
+
+  let ok = 0, failed = 0, logFails = 0, tokenTime = Date.now();
+  const failures = [];
+  for(let i = 0; i < recips.length; i++){
+    if(campCancelFlag) break;
+    const r = recips[i];
+    campProgress(i / recips.length, `${i + 1} of ${recips.length}: ${r.client.name} (${r.contact.email})`);
+    // Refresh token every ~40 min on long runs
+    if(Date.now() - tokenTime > 40 * 60000){ try { token = await getMailToken(); tokenTime = Date.now(); } catch(e){} }
+    let res = await campDeliver(token, mode, r);
+    if(!res.ok && res.status === 401){
+      try { token = await getMailToken(); tokenTime = Date.now(); res = await campDeliver(token, mode, r); } catch(e){}
+    }
+    if(res.ok) ok++; else { failed++; failures.push(r.client.name + ': ' + res.error); }
+    const row = {
+      id: campId(), campaign_id: campaign.id, client_name: r.client.name,
+      contact_name: r.contact.name || null, email: r.contact.email,
+      status: res.ok ? (mode === 'send' ? 'sent' : 'drafted') : 'failed',
+      error: res.ok ? null : String(res.error).slice(0, 500),
+      sent_at: new Date().toISOString()
+    };
+    try { await sbUpsert('email_campaign_recipients', row); campRecipLog.push(row); }
+    catch(e){ logFails++; campRecipLog.push(row); console.warn('recipient log failed', e); }
+    // A permission error will fail every email. Stop early instead of hammering.
+    if(!res.ok && res.status === 403 && ok === 0){ campCancelFlag = true; }
+    if(i < recips.length - 1 && !campCancelFlag) await campSleep(mode === 'send' ? CAMP_SEND_GAP_MS : 400);
+  }
+
+  campaign.sent_count = ok;
+  campaign.failed_count = failed;
+  campaign.status = campCancelFlag ? 'stopped' : (failed ? 'done_with_errors' : 'done');
+  campaign.sent_at = new Date().toISOString();
+  try { await sbUpsert('email_campaigns', campaign); } catch(e){ logFails++; }
+
+  campSending = false;
+  window.removeEventListener('beforeunload', campBeforeUnload);
+  document.getElementById('camp-cancel-btn').style.display = 'none';
+  campProgress((ok + failed) / recips.length,
+    `${mode === 'send' ? 'Sent' : 'Drafted'} ${ok}` + (failed ? ` · ${failed} failed` : '') + (campaign.status === 'stopped' ? ' · stopped early' : ''));
+  campUpdateHistCount();
+  campUpdateGoBtn();
+  campRenderRecipients();
+
+  let msg = `${mode === 'send' ? 'Sent' : 'Created drafts for'} ${ok} of ${recips.length}.`;
+  if(failed) msg += `\n\n${failed} failed:\n` + failures.slice(0, 8).join('\n') + (failures.length > 8 ? '\n…see History for the rest' : '');
+  if(failures.some(f => /denied|forbidden|403|scope|consent/i.test(f))) msg += '\n\nThis looks like a permissions issue. Mail.Send / Mail.ReadWrite may need approval in Azure.';
+  if(logFails) msg += `\n\n⚠ ${logFails} log entr${logFails > 1 ? 'ies' : 'y'} didn't save to Supabase.`;
+  if(!failed && !campCancelFlag){
+    msg += '\n\nClear the composer for the next campaign?';
+    if(confirm(msg)) campClearComposer();
+  } else alert(msg);
+}
+
+function campClearComposer(){
+  document.getElementById('camp-name').value = '';
+  document.getElementById('camp-subject').value = '';
+  document.getElementById('camp-body').value = '';
+  campSel = {};
+  document.getElementById('camp-progress').classList.remove('on');
+  campRenderRecipients();
+}
+
+// ── History ──
+function campRenderHistory(){
+  const wrap = document.getElementById('camp-hist-wrap');
+  if(!campTablesOk){
+    wrap.innerHTML = '<div class="camp-empty">Campaign tables aren\'t set up in Supabase yet.</div>'; return;
+  }
+  const list = [...campCampaigns].sort((a, b) => (b.created_at || '').localeCompare(a.created_at || ''));
+  if(!list.length){ wrap.innerHTML = '<div class="camp-empty">No campaigns yet.</div>'; return; }
+  wrap.innerHTML = list.map(cp => {
+    const recs = campRecipLog.filter(r => r.campaign_id === cp.id).sort((a, b) => a.client_name.localeCompare(b.client_name));
+    const okN = recs.filter(r => r.status !== 'failed').length;
+    const failN = recs.filter(r => r.status === 'failed').length;
+    const when = cp.created_at ? new Date(cp.created_at).toLocaleString('en-US', { month: 'short', day: 'numeric', year: 'numeric', hour: 'numeric', minute: '2-digit' }) : '';
+    const recHtml = recs.map(r => `<div class="camp-hist-rec">
+        <span class="camp-pill ${r.status === 'failed' ? 'fail' : r.status === 'drafted' ? 'draft' : ''}">${campEsc(r.status)}</span>
+        <span style="flex:1;min-width:0;"><b>${campEsc(r.client_name)}</b> · ${campEsc(r.contact_name || '')} &lt;${campEsc(r.email)}&gt;
+        ${r.error ? `<br><span style="color:var(--danger);font-size:11px;">${campEsc(r.error)}</span>` : ''}</span></div>`).join('');
+    const idEsc = campEsc(cp.id);
+    return `<div class="camp-hist-item" id="camp-h-${idEsc}">
+      <div class="camp-hist-head" onclick="this.parentElement.classList.toggle('open')">
+        <span class="camp-hist-title">${campEsc(cp.name || cp.subject)}</span>
+        <span class="camp-pill ${cp.mode === 'draft' ? 'draft' : ''}">${cp.mode === 'draft' ? 'drafts' : 'sent'} ${okN}</span>
+        ${failN ? `<span class="camp-pill fail">failed ${failN}</span>` : ''}
+        ${cp.status === 'stopped' ? '<span class="camp-pill fail">stopped</span>' : ''}
+        <span class="camp-hist-meta">${campEsc(when)}</span>
+      </div>
+      <div class="camp-hist-body">
+        <div style="font-size:12px;color:var(--text-muted);margin-bottom:4px;">Subject</div>
+        <div style="margin-bottom:10px;">${campEsc(cp.subject)}</div>
+        <div style="font-size:12px;color:var(--text-muted);margin-bottom:4px;">Message</div>
+        <div style="margin-bottom:12px;white-space:pre-wrap;">${campEsc(cp.body)}</div>
+        <div class="camp-actions camp-send-only" style="margin:0 0 12px;">
+          <button class="camp-btn small" onclick="campReuse('${idEsc}', false)">Reuse as new campaign</button>
+          ${failN ? `<button class="camp-btn small" onclick="campReuse('${idEsc}', true)">Retry the ${failN} failed</button>` : ''}
+        </div>
+        ${recHtml || '<div class="camp-empty" style="padding:10px">No recipients logged.</div>'}
+      </div>
+    </div>`;
+  }).join('');
+}
+
+function campReuse(id, onlyFailed){
+  const cp = campCampaigns.find(c => c.id === id); if(!cp) return;
+  document.getElementById('camp-name').value = (cp.name || '') + (onlyFailed ? ' (retry)' : ' (copy)');
+  document.getElementById('camp-subject').value = cp.subject || '';
+  document.getElementById('camp-body').value = cp.body || '';
+  campSel = {};
+  if(onlyFailed){
+    campRecipLog.filter(r => r.campaign_id === id && r.status === 'failed').forEach(r => {
+      const opts = campContactOptions(r.client_name);
+      const j = opts.findIndex(o => o.email.toLowerCase() === (r.email || '').toLowerCase());
+      if(opts.length) campSel[r.client_name] = String(j >= 0 ? j : 0);
+    });
+  }
+  campSetView('new');
+  campRenderRecipients();
+  window.scrollTo(0, 0);
+}
 </script>
 
 <!-- Bulk email select bar -->
