@@ -7,9 +7,11 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="CVT">
-<meta name="theme-color" content="#1a1814">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f6f7f9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c0e12" media="(prefers-color-scheme: dark)">
 <link rel="manifest" href="manifest.json">
-<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300..700&display=swap" rel="stylesheet">
 <style>
   :root {
     --bg: #f5f3ee;
@@ -1073,7 +1075,7 @@
     font-family: var(--mono);
     font-size: 11px;
     cursor: pointer;
-    color: var(--accent);
+    color: var(--accent-text);
     text-align: center;
     font-weight: 600;
     transition: background 0.15s, color 0.15s, border-color 0.15s;
@@ -1230,7 +1232,7 @@
     border-left: 3px solid var(--accent) !important;
     padding-left: 11px;
   }
-  .map-client-item.map-selected .map-client-name { color: var(--accent) !important; -webkit-text-fill-color: var(--accent); font-weight: 600; }
+  .map-client-item.map-selected .map-client-name { color: var(--accent-text) !important; -webkit-text-fill-color: var(--accent); font-weight: 600; }
   #map-reset-btn {
     position: absolute;
     top: 10px;
@@ -1284,7 +1286,7 @@
     cursor: pointer; transition: background 0.12s;
   }
   .route-search-item:hover { background: var(--accent-light); }
-  .route-search-item .add-icon { margin-left:auto; font-size:16px; color:var(--accent); flex-shrink:0; }
+  .route-search-item .add-icon { margin-left:auto; font-size:16px; color:var(--accent-text); flex-shrink:0; }
   .route-stop-item {
     display: flex; align-items: center; gap: 8px;
     padding: 8px 14px; border-bottom: 1px solid var(--border);
@@ -1476,7 +1478,7 @@
   }
 
   .cal-day-header.today-col .cal-date-num {
-    color: var(--accent);
+    color: var(--accent-text);
   }
 
   .cal-day-header.today-col {
@@ -1645,7 +1647,7 @@
     letter-spacing: 0.03em;
     flex-shrink: 0;
   }
-  .vt-formal { background: var(--accent-light); color: var(--accent); }
+  .vt-formal { background: var(--accent-light); color: var(--accent-text); }
   .vt-adhoc  { background: var(--info-light);   color: var(--info); }
   .vt-phone  { background: var(--warning-light); color: var(--warning); }
 
@@ -1664,7 +1666,7 @@
     transition: color 0.12s; flex-shrink: 0;
     font-family: var(--mono);
   }
-  .visit-edit-btn:hover { color: var(--accent); }
+  .visit-edit-btn:hover { color: var(--accent-text); }
 
   .visit-entry.editing {
     flex-direction: column;
@@ -1823,14 +1825,14 @@
     font-size: 10px;
     color: var(--text-muted);
   }
-  .vcb-f { color: var(--accent); font-weight: 600; }
+  .vcb-f { color: var(--accent-text); font-weight: 600; }
   .vcb-a { color: var(--info); font-weight: 600; }
 
   /* ── Custom columns ── */
   th.th-custom { position: relative; }
   th.th-add-col {
     cursor: pointer;
-    color: var(--accent);
+    color: var(--accent-text);
     padding: 10px 12px;
     white-space: nowrap;
   }
@@ -1982,7 +1984,7 @@
 
   .dir-contact-links a {
     font-size: 12px;
-    color: var(--accent);
+    color: var(--accent-text);
     text-decoration: none;
     font-family: var(--mono);
     white-space: nowrap;
@@ -2003,7 +2005,7 @@
   }
 
   .dir-website-row a {
-    color: var(--accent);
+    color: var(--accent-text);
     text-decoration: none;
     overflow: hidden;
     text-overflow: ellipsis;
@@ -2440,8 +2442,8 @@
     font-weight: 500;
     background: var(--bg);
   }
-  .todo-day-tab.today-tab { color: var(--accent); }
-  .todo-day-tab.today-tab.active { color: var(--accent); }
+  .todo-day-tab.today-tab { color: var(--accent-text); }
+  .todo-day-tab.today-tab.active { color: var(--accent-text); }
   .todo-day-num {
     font-size: 15px;
     font-weight: 600;
@@ -2622,7 +2624,7 @@
     letter-spacing: 0.03em;
     transition: border-color 0.15s, color 0.15s;
   }
-  .todo-log-btn:hover { border-color: var(--accent); color: var(--accent); }
+  .todo-log-btn:hover { border-color: var(--accent); color: var(--accent-text); }
   /* Daily Log Modal */
   .daily-log-overlay {
     display: none; position: fixed; inset: 0;
@@ -2668,7 +2670,7 @@
     font-family: var(--mono); font-size: 10px; color: var(--text-muted);
     cursor: pointer; transition: all 0.15s;
   }
-  .daily-log-scope-btn.active { border-color: var(--accent); color: var(--accent); background: var(--accent-light); }
+  .daily-log-scope-btn.active { border-color: var(--accent); color: var(--accent-text); background: var(--accent-light); }
   .daily-log-copy-btn {
     padding: 8px 18px; border-radius: var(--radius);
     background: var(--accent); color: #fff; border: none;
@@ -2831,7 +2833,7 @@
     padding: 0;
     width: 80px;
   }
-  .todo-due-time input[type="time"]:focus { outline: none; color: var(--accent); }
+  .todo-due-time input[type="time"]:focus { outline: none; color: var(--accent-text); }
   .todo-item.due-now .todo-due-time { color: var(--danger); }
   .todo-item.due-now .todo-due-time input[type="time"] { color: var(--danger); }
   @media (max-width: 768px) {
@@ -2907,6 +2909,311 @@
     .camp-input, .camp-textarea, .camp-select { font-size: 16px; } /* stops iOS zoom */
     .camp-list { max-height: 360px; }
   }
+</style>
+<style id="theme-layer">
+/* ═══════════════════════════════════════════════════════════════════════
+   THEME LAYER — clean, modern, light + dark (follows the phone/computer setting)
+   Loaded LAST so it wins over the older rules above it.
+   To change the look, start with the tokens in :root and the dark block below.
+   ═══════════════════════════════════════════════════════════════════════ */
+
+:root {
+  color-scheme: light dark;
+
+  /* surfaces */
+  --bg: #f6f7f9;
+  --surface: #ffffff;
+  --surface2: #f1f3f6;
+  --border: #e6e8ec;
+
+  /* text */
+  --text: #14171c;
+  --text-muted: #6b7280;
+
+  /* brand green: --accent is for fills (white text sits on it), --accent-text is for green text on a surface */
+  --accent: #1f6f4a;
+  --accent-text: #1f6f4a;
+  --accent-light: #e6f4ec;
+  --on-accent: #ffffff;
+
+  /* status colors */
+  --danger: #c4301f;   --danger-light: #fdecea;
+  --warning: #a15c07;  --warning-light: #fff4de;
+  --info: #1d5fc4;     --info-light: #e8f0fd;
+  --success: #177245;  --success-light: #e4f5ec;
+
+  /* shape + depth */
+  --radius: 10px;
+  --radius-lg: 14px;
+  --shadow-sm: 0 1px 2px rgba(16, 24, 40, .05);
+  --shadow-md: 0 6px 16px -4px rgba(16, 24, 40, .10), 0 2px 4px rgba(16, 24, 40, .04);
+  --shadow-lg: 0 24px 60px -12px rgba(16, 24, 40, .30);
+  --overlay: rgba(15, 23, 42, .45);
+  --ring: 0 0 0 3px color-mix(in srgb, var(--accent) 24%, transparent);
+  --glass: color-mix(in srgb, var(--surface) 82%, transparent);
+
+  /* one friendly typeface everywhere; numbers use even-width digits so columns line up */
+  --mono: 'DM Sans', system-ui, -apple-system, sans-serif;
+  --sans: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0c0e12;
+    --surface: #14171c;
+    --surface2: #1c2027;
+    --border: #272c35;
+    --text: #e9ecf1;
+    --text-muted: #98a1ae;
+
+    --accent: #1e8556;
+    --accent-text: #4fcf8a;
+    --accent-light: rgba(79, 207, 138, .14);
+
+    --danger: #ff8f80;   --danger-light: rgba(255, 107, 90, .15);
+    --warning: #f5b94a;  --warning-light: rgba(245, 185, 74, .15);
+    --info: #7db4ff;     --info-light: rgba(90, 150, 255, .16);
+    --success: #56d59a;  --success-light: rgba(70, 200, 140, .15);
+
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, .4);
+    --shadow-md: 0 8px 20px -4px rgba(0, 0, 0, .55);
+    --shadow-lg: 0 28px 70px -14px rgba(0, 0, 0, .75);
+    --overlay: rgba(0, 0, 0, .62);
+  }
+}
+
+/* ── Base ─────────────────────────────────────────────────────────────── */
+html { -webkit-text-size-adjust: 100%; }
+body {
+  font-feature-settings: 'tnum' 1;
+  -webkit-font-smoothing: antialiased;
+  letter-spacing: -0.003em;
+}
+::selection { background: color-mix(in srgb, var(--accent) 28%, transparent); }
+* { scrollbar-width: thin; scrollbar-color: color-mix(in srgb, var(--text-muted) 45%, transparent) transparent; }
+
+/* ── Sidebar (light) ──────────────────────────────────────────────────── */
+.sidebar { background: var(--surface); color: var(--text); border-right: 1px solid var(--border); }
+.sidebar-brand { border-bottom: none; padding: 22px 20px 6px; }
+.sidebar-brand h1 {
+  display: flex; align-items: center; gap: 10px;
+  color: var(--text); font-size: 15px; font-weight: 650; letter-spacing: -0.015em;
+}
+.sidebar-brand h1::before {
+  content: ""; flex: 0 0 28px; height: 28px; border-radius: 9px;
+  background: linear-gradient(135deg, var(--accent), color-mix(in srgb, var(--accent) 50%, #8be8b4));
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .2), 0 2px 6px -2px color-mix(in srgb, var(--accent) 60%, transparent);
+}
+.sidebar-brand p { color: var(--text-muted); font-family: var(--sans); font-size: 12px; margin: 6px 0 0 38px; }
+.sidebar-nav { padding: 10px 12px; }
+.nav-label {
+  font-family: var(--sans); font-size: 11px; font-weight: 600; letter-spacing: 0.06em;
+  color: var(--text-muted); opacity: .8; padding: 0 10px; margin: 18px 0 6px;
+}
+.nav-label:first-child { margin-top: 0; }
+.nav-item {
+  padding: 8px 10px; border-radius: 9px; font-size: 13.5px; font-weight: 500;
+  color: var(--text-muted); transition: background .15s, color .15s;
+}
+.nav-item:hover { background: var(--surface2); color: var(--text); }
+.nav-item.active { background: var(--accent-light); color: var(--accent-text); font-weight: 600; box-shadow: none; }
+.nav-dot { width: 6px; height: 6px; opacity: .9; }
+.nav-count {
+  font-family: var(--sans); font-size: 11px; font-weight: 600;
+  background: var(--surface2); color: var(--text-muted); padding: 1px 7px; border-radius: 999px;
+}
+.nav-item.active .nav-count { background: color-mix(in srgb, var(--accent) 18%, transparent); color: var(--accent-text); }
+.sidebar-footer {
+  border-top: 1px solid var(--border); padding: 14px 16px; gap: 8px; align-items: stretch;
+  font-family: var(--sans); font-size: 11px; color: var(--text-muted);
+}
+.logout-btn {
+  width: 100%; margin: 0; padding: 7px 12px; background: transparent;
+  border: 1px solid var(--border); border-radius: 9px; color: var(--text-muted);
+  font-family: var(--sans); font-size: 12px; font-weight: 500; letter-spacing: 0; text-transform: none;
+}
+.logout-btn:hover { background: var(--surface2); border-color: var(--border); color: var(--text); }
+
+/* ── Top bar, search, filters, primary button ─────────────────────────── */
+.topbar {
+  background: var(--glass);
+  -webkit-backdrop-filter: saturate(1.5) blur(14px); backdrop-filter: saturate(1.5) blur(14px);
+  box-shadow: none; border-bottom: 1px solid var(--border); padding: 12px 24px;
+}
+.topbar-title { font-size: 17px; font-weight: 650; letter-spacing: -0.02em; }
+.topbar-title span {
+  font-family: var(--sans); font-size: 12px; font-weight: 500; color: var(--text-muted);
+  margin-left: 10px; padding: 2px 9px; background: var(--surface2); border-radius: 999px;
+}
+.search, .filter-select {
+  background: var(--surface2); border: 1px solid transparent; border-radius: 10px;
+  font-size: 13.5px; color: var(--text);
+}
+.search { padding: 8px 12px 8px 34px; }
+.search:focus, .filter-select:focus { background: var(--surface); border-color: var(--accent); box-shadow: var(--ring); }
+.btn-add, .btn-save, .login-btn {
+  background: var(--accent); color: var(--on-accent); border-radius: 10px; font-weight: 600;
+}
+.btn-add:hover, .btn-save:hover, .login-btn:hover { opacity: 1; filter: brightness(1.1); box-shadow: var(--shadow-md); }
+.btn-add { padding: 9px 16px; }
+.btn-cancel { border-radius: 10px; font-weight: 500; }
+.btn-cancel:hover { background: var(--surface2); border-color: var(--border); }
+.edit-btn {
+  font-family: var(--sans); font-size: 12px; font-weight: 500; padding: 5px 12px; border-radius: 8px;
+  color: var(--text-muted); background: var(--surface);
+}
+.edit-btn:hover { background: var(--surface2); border-color: var(--border); color: var(--text); }
+
+/* ── Stat cards ───────────────────────────────────────────────────────── */
+.stats-bar { padding: 16px 24px 0; border-bottom: none; gap: 12px; }
+.stat-cell { padding: 14px 18px; border-radius: 14px; gap: 6px; box-shadow: var(--shadow-sm); }
+.stat-num { font-family: var(--sans); font-size: 28px; font-weight: 650; letter-spacing: -0.03em; }
+.stat-lbl { font-family: var(--sans); font-size: 12px; font-weight: 500; text-transform: none; letter-spacing: 0; color: var(--text-muted); }
+
+/* ── Tables: one clean card, white rows, color lives in the small dot ─── */
+.table-wrap {
+  margin: 16px 24px 24px; background: var(--surface); border: 1px solid var(--border);
+  border-radius: 14px; box-shadow: var(--shadow-sm); overflow: auto;
+}
+thead { background: var(--surface2); }
+th {
+  font-family: var(--sans); font-size: 11px; font-weight: 600; letter-spacing: 0.05em;
+  color: var(--text-muted); padding: 11px 16px;
+}
+th:first-child, td:first-child { padding-left: 20px; }
+th:last-child, td:last-child { padding-right: 20px; }
+td { padding: 13px 16px; }
+tbody tr:last-child td { border-bottom: none; }
+tr.has-color td, tr:not(.has-color) td { background: transparent; }
+tr.has-color:hover td, tr:not(.has-color):hover td { background: var(--surface2); }
+tr.bulk-selected, tr.bulk-selected td { background: color-mix(in srgb, var(--accent) 10%, var(--surface)) !important; }
+.td-num, .td-city, .td-date, .td-days { font-family: var(--sans); }
+.td-num { font-size: 12px; }
+.td-city, .td-date, .td-days { font-size: 13px; }
+.td-name { font-weight: 600; }
+.client-dot { width: 9px; height: 9px; margin-right: 9px; box-shadow: 0 0 0 3px color-mix(in srgb, var(--client-color, transparent) 18%, transparent); }
+
+/* ── Badges + chips: soft pills, normal case ──────────────────────────── */
+.badge, .cad-chip {
+  font-family: var(--sans); font-size: 11.5px; font-weight: 600; letter-spacing: 0;
+  text-transform: none; padding: 3px 10px; border-radius: 999px;
+}
+.badge-missed { background: color-mix(in srgb, #c026d3 13%, var(--surface)); color: color-mix(in srgb, #a21caf 80%, var(--text)); }
+.badge-scheduled-visit, .badge-sched {
+  background: color-mix(in srgb, #7c3aed 13%, var(--surface)); color: color-mix(in srgb, #6d28d9 75%, var(--text));
+}
+.badge-sched-soon { background: color-mix(in srgb, #db2777 13%, var(--surface)); color: color-mix(in srgb, #be185d 80%, var(--text)); }
+.num-missed { color: color-mix(in srgb, #a21caf 80%, var(--text)); }
+.num-review { color: #c47eb5; }
+.is-sched { color: color-mix(in srgb, #6d28d9 75%, var(--text)); }
+
+/* ── Segmented buttons (cadence / TBR view toggles) ───────────────────── */
+.tbr-toggle-btn, .cadence-filter-btn, .cadence-view-btn {
+  font-family: var(--sans); font-size: 12.5px; font-weight: 600; border-radius: 9px;
+}
+.tbr-toggle-btn.active, .cadence-filter-btn.active, .cadence-view-btn.active {
+  background: var(--accent); color: var(--on-accent); border-color: var(--accent);
+}
+.tbr-q-card:hover, .cadence-filter-btn:hover, .todo-item:hover { border-color: var(--text-muted); }
+.tbr-q-btn.accent, .btn-visit-save, .btn-log-visit, .rep-hist-log-btn, .daily-log-copy-btn, .route-stop-num {
+  color: var(--on-accent);
+}
+.tbr-q-card, .todo-item { border-radius: 12px; }
+.tbr-q-btn { font-family: var(--sans); font-size: 12px; font-weight: 500; border-radius: 8px; }
+.tbr-q-meta, .tbr-q-rank, .cadence-legend, .tbr-queue-section-hd, .empty-state p { font-family: var(--sans); }
+.tbr-queue-section-hd { font-size: 11px; font-weight: 600; letter-spacing: 0.05em; }
+
+/* ── Modals, panels, forms ────────────────────────────────────────────── */
+.modal-bg, .rep-hist-overlay, .rev-email-overlay, .daily-log-overlay, .tbr-outreach-overlay {
+  background: var(--overlay); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
+}
+.modal { border-radius: 20px; box-shadow: var(--shadow-lg); }
+.modal-header h3 { font-size: 16px; font-weight: 650; letter-spacing: -0.01em; }
+.modal-close { border: none; background: var(--surface2); border-radius: 8px; }
+.modal-close:hover { background: var(--border); }
+.section-label {
+  font-family: var(--sans); font-size: 11px; font-weight: 600; letter-spacing: 0.06em; color: var(--text-muted);
+}
+.field label { font-family: var(--sans); font-size: 12px; font-weight: 500; }
+.field input, .field select, .field textarea {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 9px; padding: 9px 11px;
+  color: var(--text); font-family: var(--sans); font-size: 13.5px;
+}
+.field input:focus, .field select:focus, .field textarea:focus { border-color: var(--accent); box-shadow: var(--ring); outline: none; }
+
+/* ── Mobile cards + bottom tab bar ────────────────────────────────────── */
+.client-card { border-radius: 14px; border-left-width: 3px; }
+.card-name { font-weight: 650; }
+.card-due { font-family: var(--sans); }
+
+/* ── Login ────────────────────────────────────────────────────────────── */
+.login-screen {
+  background:
+    radial-gradient(900px 480px at 50% -8%, color-mix(in srgb, var(--accent) 16%, transparent), transparent 65%),
+    var(--bg);
+}
+.login-box { border-radius: 22px; padding: 38px 32px 32px; box-shadow: var(--shadow-lg); }
+.login-brand h1 {
+  font-family: var(--sans); font-size: 20px; font-weight: 650; letter-spacing: -0.02em; text-transform: none;
+}
+.login-brand h1::before {
+  content: ""; display: block; width: 46px; height: 46px; border-radius: 14px; margin: 0 auto 16px;
+  background: linear-gradient(135deg, var(--accent), color-mix(in srgb, var(--accent) 50%, #8be8b4));
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .22), 0 8px 20px -6px color-mix(in srgb, var(--accent) 70%, transparent);
+}
+.login-brand p { font-family: var(--sans); font-size: 13px; }
+.login-field label { font-family: var(--sans); font-size: 12px; font-weight: 600; text-transform: none; letter-spacing: 0; }
+.login-field input { background: var(--surface2); border-radius: 10px; padding: 11px 12px; }
+.login-field input:focus { background: var(--surface); box-shadow: var(--ring); }
+.login-btn { padding: 12px; margin-top: 10px; }
+.login-error { font-family: var(--sans); font-size: 13px; }
+
+/* ── Dark-mode fixes for older hardcoded colors ───────────────────────── */
+.camp-chip, .camp-mode label.on { background: color-mix(in srgb, #4a7fc1 14%, var(--surface)); }
+#area-map-legend { background: var(--glass); }
+.client-popup, .custom-col-popup, .rep-hist-panel, .rev-email-panel { background: var(--surface); }
+
+@media (max-width: 768px) {
+  .table-wrap { margin: 0; background: transparent; border: none; border-radius: 0; box-shadow: none; overflow: visible; }
+  .sidebar {
+    background: var(--glass) !important;
+    -webkit-backdrop-filter: saturate(1.6) blur(18px); backdrop-filter: saturate(1.6) blur(18px);
+    border-top: 1px solid var(--border) !important; border-right: none;
+  }
+  .nav-item { font-size: 10.5px !important; font-weight: 600; color: var(--text-muted); border-radius: 0 !important; }
+  .nav-item:hover { background: transparent; }
+  .nav-item.active { background: transparent; color: var(--accent-text); }
+  .nav-item.active .nav-dot { transform: scale(1.5); }
+  .topbar { padding: 12px 16px; }
+  .stats-bar { padding: 12px 12px 0; }
+}
+
+/* ---- phone refinements ---- */
+#sync-status{border-radius:999px!important;font-family:inherit!important;box-shadow:0 6px 24px rgba(0,0,0,.18);backdrop-filter:blur(10px)}
+@media (max-width:768px){
+  .topbar-title{white-space:nowrap;min-width:0;overflow:hidden;text-overflow:ellipsis}
+  .topbar-title span{white-space:nowrap}
+  .stats-bar{display:grid!important;grid-template-columns:1fr 1fr;gap:10px}
+  .stat-cell{min-width:0;padding:12px 14px}
+  #sync-status{bottom:calc(86px + env(safe-area-inset-bottom))!important;right:50%!important;transform:translateX(50%)}
+}
+@media (max-width:768px){
+  .topbar-title{flex:0 0 100%;width:100%}
+  .search-wrap{flex:1 1 100%;order:5}
+  .topbar .filter-select{flex:1 1 0}
+}
+.stats-bar[style*="display: none"]{display:none!important}
+@media (max-width:768px){
+  #calendar-view > div:first-child{flex-wrap:wrap!important;padding:12px 16px!important;row-gap:10px}
+  #cal-week-label{flex:1 1 40%!important;white-space:nowrap}
+  #cal-add-btn{flex:1 1 100%;order:9}
+  #teams-sync-btn,#cal-add-btn{min-height:40px}
+}
+@media (max-width:768px){
+  .todo-input-wrap{flex-wrap:wrap;gap:10px}
+  .todo-day-select{flex:1 1 100%}
+  .todo-input{min-width:0;flex:1 1 0;box-sizing:border-box}
+}
 </style>
 <script>
 // Load MSAL dynamically
@@ -3902,7 +4209,7 @@ function renderStats(){
     html=`<div class="stat-cell"><div class="stat-num num-success">${reviewed}</div><div class="stat-lbl">Reviewed</div></div>
           <div class="stat-cell"><div class="stat-num num-warning">${awaiting}</div><div class="stat-lbl">Awaiting review</div></div>
           <div class="stat-cell"><div class="stat-num">${notSent}</div><div class="stat-lbl">Not sent</div></div>
-          <div class="stat-cell"><div class="stat-num" style="color:#c47eb5;">${totalEmails}</div><div class="stat-lbl">Emails logged</div></div>`;
+          <div class="stat-cell"><div class="stat-num num-review">${totalEmails}</div><div class="stat-lbl">Emails logged</div></div>`;
   } else if(currentTab==='tbr'){
     const comp=clients.filter(c=>getTBRStatus(c).cls==='completed').length;
     const overdue=clients.filter(c=>getTBRStatus(c).cls==='overdue').length;
@@ -3911,7 +4218,7 @@ function renderStats(){
     const ns=clients.filter(c=>getTBRStatus(c).cls==='not-scheduled').length;
     html=`<div class="stat-cell"><div class="stat-num num-success">${comp}</div><div class="stat-lbl">Completed</div></div>
           <div class="stat-cell"><div class="stat-num num-danger">${overdue}</div><div class="stat-lbl">Overdue (1yr+)</div></div>
-          <div class="stat-cell"><div class="stat-num" style="color:#7a1f5c;">${missed}</div><div class="stat-lbl">Missed visit</div></div>
+          <div class="stat-cell"><div class="stat-num num-missed">${missed}</div><div class="stat-lbl">Missed visit</div></div>
           <div class="stat-cell"><div class="stat-num num-warning">${pend}</div><div class="stat-lbl">Pending / due soon</div></div>
           <div class="stat-cell"><div class="stat-num">${ns}</div><div class="stat-lbl">Not scheduled</div></div>`;
   } else if(currentTab==='reports'){
@@ -4019,7 +4326,7 @@ function renderCards(rows){
       const p = phoneData[c.name]||{};
       const ipDue = cv.ip.nextDue ? fmt(cv.ip.nextDue) : '—';
       const phDue = cv.ph.nextDue ? fmt(cv.ph.nextDue) : '—';
-      const schedBadge = c.scheduledVisit ? ` <span style="display:inline-block;margin-left:6px;background:#f0e8ff;color:#5a2da0;font-family:var(--mono);font-size:9px;font-weight:600;padding:1px 6px;border-radius:3px;text-transform:uppercase;letter-spacing:0.03em;">📅 ${fmt(c.scheduledVisit)}</span>` : '';
+      const schedBadge = c.scheduledVisit ? ` <span class="badge badge-sched" style="margin-left:6px;font-size:10.5px;padding:1px 8px;">📅 ${fmt(c.scheduledVisit)}</span>` : '';
       summary = `<div class="card-due">📍 ${ipDue} &nbsp;·&nbsp; 💬 ${phDue}${schedBadge}</div>`;
       const allLog = getVisitLog(c.name).slice().sort((a,b)=>(b.date||'').localeCompare(a.date||''));
       const logRows = allLog.length
@@ -4033,7 +4340,7 @@ function renderCards(rows){
         <div class="card-detail-row"><span class="card-detail-label">Most recent contact (any kind)</span><span class="card-detail-val">${fmt(lastAnyContactDate(c))}</span></div>
         <div class="card-detail-row"><span class="card-detail-label">Legacy visit slots 1 / 2</span><span class="card-detail-val" style="color:var(--text-muted);">${fmt(c.lastVisit)} / ${fmt(c.lastVisit2)}</span></div>
         <div class="card-detail-row"><span class="card-detail-label">Legacy phone slots 1 / 2</span><span class="card-detail-val" style="color:var(--text-muted);">${fmt(p.ph1)} / ${fmt(p.ph2)}</span></div>
-        ${c.scheduledVisit ? `<div class="card-detail-row"><span class="card-detail-label">Scheduled visit</span><span class="card-detail-val" style="color:#5a2da0;font-weight:600;">📅 ${fmt(c.scheduledVisit)}</span></div>` : ''}
+        ${c.scheduledVisit ? `<div class="card-detail-row"><span class="card-detail-label">Scheduled visit</span><span class="card-detail-val is-sched" style="font-weight:600;">📅 ${fmt(c.scheduledVisit)}</span></div>` : ''}
         <div class="card-detail-row"><span class="card-detail-label">Address</span><span class="card-detail-val">${[c.address,c.city].filter(Boolean).join(', ')||'—'}</span></div>
         ${c.mainPhone ? `<div class="card-detail-row"><span class="card-detail-label">Main Phone</span><a href="${telHref(c.mainPhone)}" data-num="${escHtml(c.mainPhone)}" onclick="copyPhone(event,this.dataset.num)" style="font-family:var(--mono);font-size:12px;color:var(--accent);text-decoration:none;">${c.mainPhone}</a></div>` : ''}
         <div class="card-detail-row" style="margin-top:6px;"><span class="card-detail-label" style="font-weight:600;">All logged contacts (${allLog.length})</span><span class="card-detail-val"></span></div>
@@ -4610,6 +4917,7 @@ function switchTab(tab,el){
     document.getElementById('clients-cards-wrap').style.display = isMobile() ? 'flex' : 'none';
     renderClients();
   } else if(tab === 'map'){
+    { const _tt=document.getElementById('tbr-view-toggle'); if(_tt) _tt.style.display='none'; }
     clientsView.style.display = 'none';
     mapView.style.display = 'flex';
     calView.style.display = 'none';
@@ -4639,6 +4947,7 @@ function switchTab(tab,el){
     if(topbar) topbar.innerHTML = 'Cadence <span>contact schedule</span>';
     renderCadenceView();
   } else if(tab === 'calendar'){
+    { const _tt=document.getElementById('tbr-view-toggle'); if(_tt) _tt.style.display='none'; }
     clientsView.style.display = 'none';
     mapView.style.display = 'none';
     calView.style.display = 'flex';
@@ -4667,6 +4976,7 @@ function switchTab(tab,el){
     if(topbar) topbar.innerHTML = 'Ask Claude <span>AI assistant</span>';
     initAiView();
   } else if(tab === 'todo'){
+    { const _tt=document.getElementById('tbr-view-toggle'); if(_tt) _tt.style.display='none'; }
     clientsView.style.display = 'none';
     mapView.style.display = 'none';
     calView.style.display = 'none';
@@ -5432,11 +5742,11 @@ function renderDashboard(){
 
   const typeBadgeStyle = type => {
     const map = {
-      'In-person': 'background:#e8f0ea;color:#2d5a3d;',
-      'Phone': 'background:#e3eef7;color:#1a4060;',
-      'TBR': 'background:#fdf3dc;color:#7a5500;',
-      'Review': 'background:#f5e8f5;color:#6b3b6b;',
-      'Valley View': 'background:#e3eef7;color:#1a4060;'
+      'In-person': 'background:color-mix(in srgb,#2d9a62 15%,transparent);color:color-mix(in srgb,#2d9a62 65%,var(--text));',
+      'Phone': 'background:color-mix(in srgb,#3b82c4 15%,transparent);color:color-mix(in srgb,#3b82c4 65%,var(--text));',
+      'TBR': 'background:color-mix(in srgb,#d99a0b 15%,transparent);color:color-mix(in srgb,#d99a0b 65%,var(--text));',
+      'Review': 'background:color-mix(in srgb,#b050b0 15%,transparent);color:color-mix(in srgb,#b050b0 65%,var(--text));',
+      'Valley View': 'background:color-mix(in srgb,#3b82c4 15%,transparent);color:color-mix(in srgb,#3b82c4 65%,var(--text));'
     };
     return map[type] || '';
   };
@@ -6600,7 +6910,7 @@ function renderScheduledVisitBadge(c){
   const daysUntil = Math.round((sv - todayMidnight)/(1000*60*60*24));
   const soon = daysUntil <= 7;
   const suffix = daysUntil === 0 ? ' · today' : daysUntil === 1 ? ' · tomorrow' : ` · ${daysUntil}d`;
-  return `<span class="badge badge-scheduled-visit" style="${soon?'background:#ffe8f7;color:#7a2060;':''}">📅 ${fmt(c.scheduledVisit)}${suffix}</span>`;
+  return `<span class="badge badge-scheduled-visit${soon?' badge-sched-soon':''}">📅 ${fmt(c.scheduledVisit)}${suffix}</span>`;
 }
 
 function renderVisitCountBadge(name){
